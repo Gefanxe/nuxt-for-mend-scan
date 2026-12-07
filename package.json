@@ -1,0 +1,32 @@
+{
+  "name": "nuxt-for-mend-scan",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare",
+    "lint": "eslint .",
+    "typecheck": "nuxt typecheck"
+  },
+  "dependencies": {
+    "@iconify-json/lucide": "^1.2.164",
+    "@iconify-json/simple-icons": "^1.2.105",
+    "@nuxt/icon": "^2.6.5",
+    "@nuxt/ui": "^4.13.1",
+    "nuxt": "^4.7.1",
+    "tailwindcss": "^4.3.5"
+  },
+  "devDependencies": {
+    "@nuxt/eslint": "^1.17.0",
+    "@types/node": "^24.19.4",
+    "eslint": "^10.16.0",
+    "typescript": "^6.0.3",
+    "vue-tsc": "^3.4.1"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true,
+    "vue-demi@0.14.10": true
+  }
+}
